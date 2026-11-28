@@ -1,0 +1,3 @@
+NAME                   IMAGE                COMMAND                  SERVICE   CREATED              STATUS                        PORTS
+lab2-streaming-app-1   lab2-streaming-app   "python -m app.main"     app       About a minute ago   Up 57 seconds (healthy)       127.0.0.1:8000->8000/tcp
+lab2-streaming-db-1    postgres:16-alpine   "docker-entrypoint.s…"   db        About a minute ago   Up About a minute (healthy)   5432/tcp

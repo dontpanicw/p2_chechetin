@@ -1,0 +1,11 @@
+test_failure_rolls_back_both_aggregate_and_processed_mark (test_transactions.TransactionTests.test_failure_rolls_back_both_aggregate_and_processed_mark) ... ok
+test_late_event_corrects_snapshot_and_noop_preserves_revision (test_transactions.TransactionTests.test_late_event_corrects_snapshot_and_noop_preserves_revision) ... ok
+test_ambiguous_time_is_rejected (test_validation.ValidationTests.test_ambiguous_time_is_rejected) ... ok
+test_event_time_crosses_utc_day (test_validation.ValidationTests.test_event_time_crosses_utc_day) ... ok
+test_invalid_numeric_values_are_rejected (test_validation.ValidationTests.test_invalid_numeric_values_are_rejected) ... ok
+test_invalid_shape_and_identifiers_are_rejected (test_validation.ValidationTests.test_invalid_shape_and_identifiers_are_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.065s
+
+OK

@@ -1,0 +1,99 @@
+{
+  "health": {
+    "status": "ok",
+    "workers_alive": true
+  },
+  "status": {
+    "raw_count": 8,
+    "pending_count": 0,
+    "processed_count": 8
+  },
+  "metrics": [
+    {
+      "event_date": "2026-11-27",
+      "sensor_id": "demo-a",
+      "event_count": 2,
+      "total": "34",
+      "min_value": "16",
+      "max_value": "18",
+      "updated_at": "2026-11-28T16:36:32.020416+00:00",
+      "average": "17.0000000000000000"
+    },
+    {
+      "event_date": "2026-11-27",
+      "sensor_id": "demo-b",
+      "event_count": 2,
+      "total": "54",
+      "min_value": "26",
+      "max_value": "28",
+      "updated_at": "2026-11-28T16:36:29.984634+00:00",
+      "average": "27.0000000000000000"
+    },
+    {
+      "event_date": "2026-11-28",
+      "sensor_id": "demo-a",
+      "event_count": 2,
+      "total": "42",
+      "min_value": "20",
+      "max_value": "22",
+      "updated_at": "2026-11-28T16:36:29.984808+00:00",
+      "average": "21.0000000000000000"
+    },
+    {
+      "event_date": "2026-11-28",
+      "sensor_id": "demo-b",
+      "event_count": 2,
+      "total": "62",
+      "min_value": "30",
+      "max_value": "32",
+      "updated_at": "2026-11-28T16:36:29.984940+00:00",
+      "average": "31.0000000000000000"
+    }
+  ],
+  "reports": [
+    {
+      "event_date": "2026-11-27",
+      "sensor_id": "demo-a",
+      "event_count": 2,
+      "total": "34",
+      "min_value": "16",
+      "max_value": "18",
+      "revision": 2,
+      "refreshed_at": "2026-11-28T16:36:36.077741+00:00",
+      "average": "17.0000000000000000"
+    },
+    {
+      "event_date": "2026-11-27",
+      "sensor_id": "demo-b",
+      "event_count": 2,
+      "total": "54",
+      "min_value": "26",
+      "max_value": "28",
+      "revision": 1,
+      "refreshed_at": "2026-11-28T16:36:31.055094+00:00",
+      "average": "27.0000000000000000"
+    },
+    {
+      "event_date": "2026-11-28",
+      "sensor_id": "demo-a",
+      "event_count": 2,
+      "total": "42",
+      "min_value": "20",
+      "max_value": "22",
+      "revision": 1,
+      "refreshed_at": "2026-11-28T16:36:31.055117+00:00",
+      "average": "21.0000000000000000"
+    },
+    {
+      "event_date": "2026-11-28",
+      "sensor_id": "demo-b",
+      "event_count": 2,
+      "total": "62",
+      "min_value": "30",
+      "max_value": "32",
+      "revision": 1,
+      "refreshed_at": "2026-11-28T16:36:31.055129+00:00",
+      "average": "31.0000000000000000"
+    }
+  ]
+}

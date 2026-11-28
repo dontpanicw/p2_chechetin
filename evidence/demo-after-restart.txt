@@ -1,0 +1,11 @@
+До позднего события: {"event_date": "2026-11-27", "sensor_id": "demo-a", "event_count": 2, "total": "34", "min_value": "16", "max_value": "18", "revision": 2, "refreshed_at": "2026-11-28T16:36:36.077741+00:00", "average": "17.0000000000000000"}
+Повторный запуск: 8 событий уже были в БД, агрегаты и revision не изменились.
+Корректных POST=10: accepted=0, duplicate=10.
+Отклонено: конфликт event_id -> 409; boolean вместо числа -> 400.
+Итог: 8 уникальных событий, 4 суточных агрегата; сумма значений=192.
+event_date  sensor   count total min max average
+2026-11-27 demo-a 2 34 16 18 17.0000000000000000
+2026-11-27 demo-b 2 54 26 28 27.0000000000000000
+2026-11-28 demo-a 2 42 20 22 21.0000000000000000
+2026-11-28 demo-b 2 62 30 32 31.0000000000000000
+PASS: out-of-order, event-time UTC, duplicate, late correction, conflict, validation.

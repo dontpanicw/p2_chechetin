@@ -1,0 +1,4 @@
+Client: 27.4.0; Server: 27.4.0
+Docker Compose version v2.31.0-desktop.2
+Python 3.12.16
+PostgreSQL 16.10 on aarch64-unknown-linux-musl, compiled by gcc (Alpine 14.2.0) 14.2.0, 64-bit

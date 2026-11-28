@@ -1,0 +1,132 @@
+ Service app  Building
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [app internal] load build definition from Dockerfile
+#1 transferring dockerfile: 353B done
+#1 DONE 0.0s
+
+#2 [app internal] load metadata for docker.io/library/python:3.12-slim
+#2 DONE 2.8s
+
+#3 [app internal] load .dockerignore
+#3 transferring context: 148B done
+#3 DONE 0.0s
+
+#4 [app internal] load build context
+#4 transferring context: 66.06kB done
+#4 DONE 0.0s
+
+#5 [app 1/7] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#5 resolve docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 0.0s done
+#5 sha256:b37b16754da2430b6225ca41d206fdf4b06d72f378fa321a86dc20ee5823f6d8 0B / 1.27MB 0.2s
+#5 sha256:cb82b968e30a0eaf3f0c3a4e1a996dacd981119f68d33d1febff34c1122fb106 0B / 12.06MB 0.2s
+#5 sha256:226fb6b313b12ce882faf519cb42d6e89f8063b552103e61753eb9573b63fd13 0B / 248B 0.3s
+#5 sha256:48fb00926fe468d83ca04ee6775f36350d17e0f328dfcb03aadb5de0c52ae3f6 0B / 30.20MB 0.2s
+#5 sha256:226fb6b313b12ce882faf519cb42d6e89f8063b552103e61753eb9573b63fd13 248B / 248B 0.3s done
+#5 sha256:cb82b968e30a0eaf3f0c3a4e1a996dacd981119f68d33d1febff34c1122fb106 1.05MB / 12.06MB 1.1s
+#5 sha256:cb82b968e30a0eaf3f0c3a4e1a996dacd981119f68d33d1febff34c1122fb106 2.10MB / 12.06MB 1.2s
+#5 sha256:cb82b968e30a0eaf3f0c3a4e1a996dacd981119f68d33d1febff34c1122fb106 3.15MB / 12.06MB 1.4s
+#5 sha256:cb82b968e30a0eaf3f0c3a4e1a996dacd981119f68d33d1febff34c1122fb106 5.24MB / 12.06MB 1.5s
+#5 sha256:cb82b968e30a0eaf3f0c3a4e1a996dacd981119f68d33d1febff34c1122fb106 10.49MB / 12.06MB 1.8s
+#5 sha256:cb82b968e30a0eaf3f0c3a4e1a996dacd981119f68d33d1febff34c1122fb106 12.06MB / 12.06MB 1.9s done
+#5 sha256:b37b16754da2430b6225ca41d206fdf4b06d72f378fa321a86dc20ee5823f6d8 1.05MB / 1.27MB 2.7s
+#5 sha256:b37b16754da2430b6225ca41d206fdf4b06d72f378fa321a86dc20ee5823f6d8 1.27MB / 1.27MB 3.0s done
+#5 sha256:48fb00926fe468d83ca04ee6775f36350d17e0f328dfcb03aadb5de0c52ae3f6 2.10MB / 30.20MB 3.6s
+#5 sha256:48fb00926fe468d83ca04ee6775f36350d17e0f328dfcb03aadb5de0c52ae3f6 4.19MB / 30.20MB 4.7s
+#5 sha256:48fb00926fe468d83ca04ee6775f36350d17e0f328dfcb03aadb5de0c52ae3f6 6.29MB / 30.20MB 5.4s
+#5 sha256:48fb00926fe468d83ca04ee6775f36350d17e0f328dfcb03aadb5de0c52ae3f6 8.39MB / 30.20MB 5.9s
+#5 sha256:48fb00926fe468d83ca04ee6775f36350d17e0f328dfcb03aadb5de0c52ae3f6 10.49MB / 30.20MB 6.3s
+#5 sha256:48fb00926fe468d83ca04ee6775f36350d17e0f328dfcb03aadb5de0c52ae3f6 12.58MB / 30.20MB 6.6s
+#5 sha256:48fb00926fe468d83ca04ee6775f36350d17e0f328dfcb03aadb5de0c52ae3f6 14.68MB / 30.20MB 7.1s
+#5 sha256:48fb00926fe468d83ca04ee6775f36350d17e0f328dfcb03aadb5de0c52ae3f6 16.78MB / 30.20MB 7.2s
+#5 sha256:48fb00926fe468d83ca04ee6775f36350d17e0f328dfcb03aadb5de0c52ae3f6 19.92MB / 30.20MB 7.7s
+#5 sha256:48fb00926fe468d83ca04ee6775f36350d17e0f328dfcb03aadb5de0c52ae3f6 22.02MB / 30.20MB 7.8s
+#5 sha256:48fb00926fe468d83ca04ee6775f36350d17e0f328dfcb03aadb5de0c52ae3f6 25.17MB / 30.20MB 8.1s
+#5 sha256:48fb00926fe468d83ca04ee6775f36350d17e0f328dfcb03aadb5de0c52ae3f6 27.26MB / 30.20MB 8.3s
+#5 sha256:48fb00926fe468d83ca04ee6775f36350d17e0f328dfcb03aadb5de0c52ae3f6 29.36MB / 30.20MB 8.4s
+#5 sha256:48fb00926fe468d83ca04ee6775f36350d17e0f328dfcb03aadb5de0c52ae3f6 30.20MB / 30.20MB 9.3s done
+#5 extracting sha256:48fb00926fe468d83ca04ee6775f36350d17e0f328dfcb03aadb5de0c52ae3f6
+#5 extracting sha256:48fb00926fe468d83ca04ee6775f36350d17e0f328dfcb03aadb5de0c52ae3f6 0.5s done
+#5 DONE 9.9s
+
+#5 [app 1/7] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#5 extracting sha256:b37b16754da2430b6225ca41d206fdf4b06d72f378fa321a86dc20ee5823f6d8
+#5 extracting sha256:b37b16754da2430b6225ca41d206fdf4b06d72f378fa321a86dc20ee5823f6d8 0.3s done
+#5 DONE 10.2s
+
+#5 [app 1/7] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#5 extracting sha256:cb82b968e30a0eaf3f0c3a4e1a996dacd981119f68d33d1febff34c1122fb106
+#5 extracting sha256:cb82b968e30a0eaf3f0c3a4e1a996dacd981119f68d33d1febff34c1122fb106 0.2s done
+#5 DONE 10.5s
+
+#5 [app 1/7] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#5 extracting sha256:226fb6b313b12ce882faf519cb42d6e89f8063b552103e61753eb9573b63fd13 done
+#5 DONE 10.5s
+
+#6 [app 2/7] WORKDIR /srv
+#6 DONE 0.1s
+
+#7 [app 3/7] COPY requirements.txt .
+#7 DONE 0.0s
+
+#8 [app 4/7] RUN pip install --no-cache-dir -r requirements.txt
+#8 1.213 Collecting psycopg==3.2.13 (from psycopg[binary]==3.2.13->-r requirements.txt (line 1))
+#8 1.679   Downloading psycopg-3.2.13-py3-none-any.whl.metadata (4.5 kB)
+#8 1.786 Collecting typing-extensions>=4.6 (from psycopg==3.2.13->psycopg[binary]==3.2.13->-r requirements.txt (line 1))
+#8 1.854   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#8 2.419 Collecting psycopg-binary==3.2.13 (from psycopg[binary]==3.2.13->-r requirements.txt (line 1))
+#8 2.484   Downloading psycopg_binary-3.2.13-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.whl.metadata (2.9 kB)
+#8 2.584 Downloading psycopg-3.2.13-py3-none-any.whl (206 kB)
+#8 2.932 Downloading psycopg_binary-3.2.13-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.whl (4.6 MB)
+#8 3.926    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.6/4.6 MB 4.7 MB/s eta 0:00:00
+#8 4.003 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#8 4.036 Installing collected packages: typing-extensions, psycopg-binary, psycopg
+#8 4.200 Successfully installed psycopg-3.2.13 psycopg-binary-3.2.13 typing-extensions-4.16.0
+#8 4.200 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#8 4.601 
+#8 4.601 [notice] A new release of pip is available: 25.0.1 -> 26.3
+#8 4.601 [notice] To update, run: pip install --upgrade pip
+#8 DONE 4.7s
+
+#9 [app 5/7] COPY app ./app
+#9 DONE 0.0s
+
+#10 [app 6/7] COPY tests ./tests
+#10 DONE 0.0s
+
+#11 [app 7/7] RUN useradd --create-home lab
+#11 DONE 0.1s
+
+#12 [app] exporting to image
+#12 exporting layers
+#12 exporting layers 0.4s done
+#12 exporting manifest sha256:90d92e02ac7989cfad302e2fe6f875c762dc7bd9d00cfd0a2e8732bc3d0e5466
+#12 exporting manifest sha256:90d92e02ac7989cfad302e2fe6f875c762dc7bd9d00cfd0a2e8732bc3d0e5466 done
+#12 exporting config sha256:238f4db42bdb7a86957fe9a5f8d471f56a8006ddbaf6fe00efbf027ac9856f74 done
+#12 exporting attestation manifest sha256:7f18228477fb309ee76c9056657e40ac1d49a931cd1f4f30f08ac5effdda882b done
+#12 exporting manifest list sha256:6ca0c158d8414dc9c6b81cb82d479cd2b106bb6cc69d44569dcda75b4803e671 done
+#12 naming to docker.io/library/lab2-streaming-app:latest done
+#12 unpacking to docker.io/library/lab2-streaming-app:latest 0.1s done
+ Service app  Built
+#12 DONE 0.5s
+
+#13 [app] resolving provenance for metadata file
+#13 DONE 0.0s
+ Network lab2-streaming_default  Creating
+ Network lab2-streaming_default  Created
+ Volume "lab2-streaming_pgdata"  Creating
+ Volume "lab2-streaming_pgdata"  Created
+ Container lab2-streaming-db-1  Creating
+ Container lab2-streaming-db-1  Created
+ Container lab2-streaming-app-1  Creating
+ Container lab2-streaming-app-1  Created
+ Container lab2-streaming-db-1  Starting
+ Container lab2-streaming-db-1  Started
+ Container lab2-streaming-db-1  Waiting
+ Container lab2-streaming-db-1  Healthy
+ Container lab2-streaming-app-1  Starting
+ Container lab2-streaming-app-1  Started
+ Container lab2-streaming-app-1  Waiting
+ Container lab2-streaming-db-1  Waiting
+ Container lab2-streaming-db-1  Healthy
+ Container lab2-streaming-app-1  Healthy
